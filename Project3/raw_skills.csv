@@ -1,0 +1,13 @@
+job_role,skills
+Data Scientist,Python Machine_Learning SQL Statistics Data_Analysis NumPy Pandas TensorFlow Deep_Learning
+ML Engineer,Python TensorFlow PyTorch Deep_Learning Machine_Learning Docker Kubernetes MLOps
+Backend Developer,Python Java SQL REST_APIs Docker Node.js Databases Git
+DevOps Engineer,Docker Kubernetes AWS CI_CD Linux Git Automation Cloud Infrastructure
+Cloud Architect,AWS Azure Cloud Infrastructure Networking Security Terraform Kubernetes
+Data Analyst,SQL Excel Python Data_Analysis Statistics Tableau Power_BI Visualization
+Frontend Developer,JavaScript HTML CSS React Vue Node.js UI_Design Responsive_Design
+Cybersecurity Engineer,Networking Security Linux Ethical_Hacking Cryptography Firewalls SIEM
+Full Stack Developer,JavaScript HTML CSS React Node.js Python SQL REST_APIs Git
+AI Research Scientist,Python Deep_Learning TensorFlow PyTorch Mathematics Research NLP Computer_Vision
+Database Administrator,SQL MySQL PostgreSQL MongoDB Database_Design Backup_Recovery Performance_Tuning
+Systems Administrator,Linux Windows Networking Automation Bash_Scripting Virtualization IT_Support
